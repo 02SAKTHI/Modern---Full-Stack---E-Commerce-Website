@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-stone-50 text-stone-900 antialiased dark:bg-stone-950 dark:text-stone-100 transition-colors duration-200;
+  }
+}
+
+@layer utilities {
+  .glass-nav {
+    @apply bg-white/85 dark:bg-stone-950/85 backdrop-blur-md border-b border-stone-200/80 dark:border-stone-800/80;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
